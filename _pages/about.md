@@ -68,7 +68,7 @@ TPDepth: Leveraging Text Prompts with ControlNet to Boost Diffusion-based Depth 
 
 **Yu Liu**, Kun Sun$^{*}$, Chang Tang, Yuhua Qian, Xin Li
 
-[**Paper**](https://dl.acm.org/doi/10.1145/3746027.3755384)  [**Code**](https://github.com/Lioely/TPDepth) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Paper**](https://dl.acm.org/doi/10.1145/3746027.3755384) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 </div>
 </div>
 <button type="button" class="paper-more-toggle" hidden>Show more</button>
